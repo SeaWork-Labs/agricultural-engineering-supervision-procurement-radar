@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农业工程监理招投标商机雷达"
+display_name_en: "Agricultural Engineering Supervision Procurement Radar"
+short_description: "查高标准农田、农田水利、土地整治等农业工程监理商机"
+description: "面向工程监理企业发现农业类工程监理服务公开招采线索；覆盖高标准农田、农田水利、土地整治、设施农业、现代农业产业园、养殖场建设、灌区改造及田间道路与农田输配电工程，默认查全国近30个自然日第1页，排除施工总承包、勘察设计、造价咨询、检测、招标代理和监理信息化平台采购，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-engineering-supervision-procurement-radar 查询农业工程监理服务商机，并保留监理范围、服务期、资质业绩、投资额与监理费口径的核验状态。"
+examples_zh:
+  - "查全国近30天农业工程监理服务项目，先看第1页。"
+  - "查河南高标准农田、农田水利和设施农业的工程监理招标商机。"
+  - "分析近6个月农业工程监理中标线索，说明项目类型、投资额和监理费口径。"
+examples_en:
+  - "Find nationwide supervision service tenders for agricultural engineering from the past 30 days, starting with page one."
+  - "Find supervision tenders for high-standard farmland, irrigation and facility agriculture projects in Henan."
+  - "Analyze six months of agricultural supervision awards and state project type, investment amount and supervision fee bases."
+interface:
+  display_name: "农业工程监理招投标商机雷达"
+  short_description: "查高标准农田、农田水利、土地整治等农业工程监理商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-engineering-supervision-procurement-radar 查询农业工程监理服务商机。"
